@@ -32,8 +32,9 @@ USER user
 WORKDIR /home/user
 
 # Copy environment.yml file
-ARG ENV_FILE=environment.yml
-COPY --chown=user:user ${ENV_FILE} /home/user/environment.yml
+ARG CONDA_ENV_FILE=environment.yml
+COPY --chown=user:user ${CONDA_ENV_FILE} /home/user/environment.yml
+
 
 # Create conda environment from environment.yml
 RUN conda env create -f /home/user/environment.yml --name py3.11_docker 
@@ -41,6 +42,27 @@ RUN conda env create -f /home/user/environment.yml --name py3.11_docker
 # Add conda initialization to .bashrc for interactive shells
 RUN echo 'source /opt/conda/etc/profile.d/conda.sh' >> /home/user/.bashrc \
     && echo 'conda activate py3.11_docker' >> /home/user/.bashrc
+
+# Copy requirements file
+ARG VENV_ENV_FILE=requirements.txt
+COPY --chown=user:user ${VENV_ENV_FILE} /home/user/requirements.txt
+
+# Add venv initialization, deactivate conda, pip upgrade, venve environment, activation, install requirements, deactivation, init conda again
+SHELL ["/bin/bash", "-c"]
+RUN source /home/user/.bashrc \
+    #&& conda deactivate \
+    && pip install --upgrade pip
+
+SHELL ["/bin/bash", "-c"]
+RUN python3 -m venv /home/user/.pip_env_docker \
+    && source /home/user/.pip_env_docker/bin/activate
+    
+SHELL ["/bin/bash", "-c"]
+RUN pip install -r requirements.txt
+RUN deactivate
+RUN conda init bash
+RUN source /home/user/.bashrc
+
 
 # RUN conda activate py3.11_docker
 
