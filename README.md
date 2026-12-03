@@ -145,7 +145,8 @@ edit <~/docker_opencode/>.opencode/opencode.jsonc
 cd <~/docker_opencode>
 
 # build image
-docker build --build-arg SAIA_API_KEY="${SAIA_API_KEY}" -t image_sbx_opencode_anaconda:latest     -f .mydocker/Dockerfile.conda     --build-arg ENV_FILE=environment.yml .
+docker build -t image_sbx_opencode_anaconda:latest -f .mydocker/Dockerfile.conda .
+
 ```
 
 #### Usage
@@ -155,7 +156,8 @@ docker build --build-arg SAIA_API_KEY="${SAIA_API_KEY}" -t image_sbx_opencode_an
 
 ```shell
 # run container
-docker run -it --rm     --user "$(id -u):$(id -g)"   -v <~/docker_opencode>:/workspace     -w /workspace     image_sbx_opencode_anaconda:latest     bash
+docker run -e SAIA_API_KEY="$SAIA_API_KEY" -v <~/docker_opencode>:/workspace -w /workspace -it --rm image_sbx_opencode_anaconda:latest bash
+
 
 # should return something like this ...
 (py3.11_docker) user@142c945869d7:/workspace$
@@ -175,7 +177,8 @@ OPENCODE_CONFIG=$PWD/.opencode/opencode.jsonc opencode debug config
 
 ```shell
 # run container
-docker run -it --rm     --user "$(id -u):$(id -g)"   -v </xyz/yourproject>:/workspace     -w /workspace     image_sbx_opencode_anaconda:latest     bash
+docker run -e SAIA_API_KEY="$SAIA_API_KEY" -v </xyz/yourproject>:/workspace -w /workspace -it --rm image_sbx_opencode_anaconda:latest bash
+
 
 # first request - maybe the current default LLM model is not available
 OPENCODE_CONFIG=$PWD/.opencode/opencode.jsonc opencode run "Tell me the current temperature!"
