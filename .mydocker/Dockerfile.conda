@@ -41,6 +41,7 @@ RUN echo 'source /opt/conda/etc/profile.d/conda.sh' >> /home/user/.bashrc \
 ARG VENV_ENV_FILE=requirements.txt
 COPY --chown=user:user ${VENV_ENV_FILE} /home/user/requirements.txt
 
+
 # Install opencode
 RUN curl -fsSL https://opencode.ai/v2/install | bash
 

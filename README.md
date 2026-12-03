@@ -212,3 +212,34 @@ This application is free software, licensed under GNU v3.0.
 [Gwdg-url]: https://docs.hpc.gwdg.de/services/ai-services/chat-ai/index.html
 [license-logo]: https://img.shields.io/badge/license-GNU/GPLv3-pink
 [license-url]: https://www.gnu.org/licenses/gpl-3.0.de.html
+
+Quick one-liner (deactivate conda + activate venv):
+
+conda deactivate && source /home/user/myenv/bin/activate
+
+How to disable a venv environment and to enable conda with a existing environment "aaa"
+deactivate
+conda init bash    # or zsh, depending on your shell
+source ~/.bashrc   # reload your shell config
+conda activate py3.11_docker
+
+
+# create new venv, source, install requirements
+pip install --upgrade pip
+python3 -m venv /home/user/.pip_env_docker
+source /home/user/.pip_env_docker/bin/activate
+pip install -r requirements.txt
+
+deactivate ####
+
+
+ffmpeg -i Screencast22.webm  -vf "\
+drawtext=text='Host system\\: list directory':fontcolor=white:fontsize=45:box=1:boxcolor=blue@0.7:boxborderw=10:x=(w-text_w)/2:y=(h-text_h)/2:enable='between(t,1,9)', \
+drawtext=text='Host system\\: run docker container':fontcolor=yellow:fontsize=45:box=1:boxcolor=blue@0.8:boxborderw=10:x=(w-text_w)/2:y=(h-text_h)/2:enable='between(t,12,17)', \
+drawtext=text='Sandbox\\: list directory':fontcolor=yellow:fontsize=45:box=1:boxcolor=green@0.8:boxborderw=15:x=(w-text_w)/2:y=h-100:enable='between(t,20,37)', \
+drawtext=text='Sandbox\\: OpenCode, select LLM':fontcolor=yellow:fontsize=45:box=1:boxcolor=green@0.8:boxborderw=15:x=(w-text_w)/2:y=h-100:enable='between(t,38,65)', \
+drawtext=text='Sandbox\\: OpenCode, query':fontcolor=yellow:fontsize=45:box=1:boxcolor=green@0.8:boxborderw=15:x=(w-text_w)/2:y=h-100:enable='between(t,68,85)', \
+drawtext=text='Sandbox\\: OpenCode, query via bash terminal direct and choosing model':fontcolor=yellow:fontsize=45:box=1:boxcolor=green@0.8:boxborderw=15:x=(w-text_w)/2:y=h-100:enable='between(t,95,125)', \
+drawtext=text='Exit sandbox ':fontcolor=yellow:fontsize=45:box=1:boxcolor=blue@0.8:boxborderw=15:x=(w-text_w)/2:y=(h-text_h)/2:enable='between(t,130,139)' \
+" -c:v libvpx-vp9 -crf 30 -b:v 0 -c:a copy output.webm
+
