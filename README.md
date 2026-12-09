@@ -9,7 +9,7 @@ Docker sandbox for safe use of AI coding agent <em>OpenCode</em> in terminal env
 ## Description and target audience
 
 This repository provides you an coding agent [OpenCode](https://opencode.ai/v2/docs/) that will run in a sandboxed [Docker](https://docker.com) container. You will be able to connect the sandbox with your software repository at your host computer via a terminal based environment.
-The coding agent only has access to the content of the software repository at your host.
+The coding agent only has read/write access to the content of the software repository at your host.
 The sandbox is already equipped with a customizable python anaconda environment. If your software repository at the host is python based, so the python code can also be executed into the sandbox.
 
 This repository and tutorial are intended for scientists and engineers who want to use AI coding agents to develop and improve their software code.
@@ -57,7 +57,7 @@ The sandbox is already equipped with a customizable python anaconda environment.
 -----------
 
 #### Preparation
-**Prep 1.** Clone this repository to you host computer: e.g: ```<~/docker_opencode>```
+**Prep 1.** Clone this repository somewhere to you host computer: e.g: ```<~/docker_opencode>```
 
 ```shell
 git clone https://github.com/rico-hengst/tropos.rsd.docker_opencode <~/docker_opencode>
@@ -212,34 +212,3 @@ This application is free software, licensed under GNU v3.0.
 [Gwdg-url]: https://docs.hpc.gwdg.de/services/ai-services/chat-ai/index.html
 [license-logo]: https://img.shields.io/badge/license-GNU/GPLv3-pink
 [license-url]: https://www.gnu.org/licenses/gpl-3.0.de.html
-
-Quick one-liner (deactivate conda + activate venv):
-
-conda deactivate && source /home/user/myenv/bin/activate
-
-How to disable a venv environment and to enable conda with a existing environment "aaa"
-deactivate
-conda init bash    # or zsh, depending on your shell
-source ~/.bashrc   # reload your shell config
-conda activate py3.11_docker
-
-
-# create new venv, source, install requirements
-pip install --upgrade pip
-python3 -m venv /home/user/.pip_env_docker
-source /home/user/.pip_env_docker/bin/activate
-pip install -r requirements.txt
-
-deactivate ####
-
-
-ffmpeg -i Screencast22.webm  -vf "\
-drawtext=text='Host system\\: list directory':fontcolor=white:fontsize=45:box=1:boxcolor=blue@0.7:boxborderw=10:x=(w-text_w)/2:y=(h-text_h)/2:enable='between(t,1,9)', \
-drawtext=text='Host system\\: run docker container':fontcolor=yellow:fontsize=45:box=1:boxcolor=blue@0.8:boxborderw=10:x=(w-text_w)/2:y=(h-text_h)/2:enable='between(t,12,17)', \
-drawtext=text='Sandbox\\: list directory':fontcolor=yellow:fontsize=45:box=1:boxcolor=green@0.8:boxborderw=15:x=(w-text_w)/2:y=h-100:enable='between(t,20,37)', \
-drawtext=text='Sandbox\\: OpenCode, select LLM':fontcolor=yellow:fontsize=45:box=1:boxcolor=green@0.8:boxborderw=15:x=(w-text_w)/2:y=h-100:enable='between(t,38,65)', \
-drawtext=text='Sandbox\\: OpenCode, query':fontcolor=yellow:fontsize=45:box=1:boxcolor=green@0.8:boxborderw=15:x=(w-text_w)/2:y=h-100:enable='between(t,68,85)', \
-drawtext=text='Sandbox\\: OpenCode, query via bash terminal direct and choosing model':fontcolor=yellow:fontsize=45:box=1:boxcolor=green@0.8:boxborderw=15:x=(w-text_w)/2:y=h-100:enable='between(t,95,125)', \
-drawtext=text='Exit sandbox ':fontcolor=yellow:fontsize=45:box=1:boxcolor=blue@0.8:boxborderw=15:x=(w-text_w)/2:y=(h-text_h)/2:enable='between(t,130,139)' \
-" -c:v libvpx-vp9 -crf 30 -b:v 0 -c:a copy output.webm
-
