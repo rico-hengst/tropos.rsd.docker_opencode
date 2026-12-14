@@ -30,16 +30,16 @@ WORKDIR /home/user
 ARG CONDA_ENV_FILE=environment.yml
 COPY --chown=user:user ${CONDA_ENV_FILE} /home/user/environment.yml
 
+# Copy opencode config file
+ARG OPENCODE_CONFIG_FILE=.opencode/opencode.jsonc
+COPY --chown=user:user ${OPENCODE_CONFIG_FILE} /home/user/.config/opencode/opencode.jsonc
+
 # Create conda environment
 RUN conda env create -f /home/user/environment.yml --name py3.11_docker
 
 # Add conda initialization to .bashrc
 RUN echo 'source /opt/conda/etc/profile.d/conda.sh' >> /home/user/.bashrc \
     && echo 'conda activate py3.11_docker' >> /home/user/.bashrc
-
-# Copy requirements file
-ARG VENV_ENV_FILE=requirements.txt
-COPY --chown=user:user ${VENV_ENV_FILE} /home/user/requirements.txt
 
 
 # Install opencode

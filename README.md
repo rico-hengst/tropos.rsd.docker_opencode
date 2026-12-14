@@ -31,6 +31,9 @@ Key characteristics include:
 * *Human Oversight:* Developers shift from writing code line-by-line to defining goals and reviewing the final output, focusing on architecture and logic.
 
 
+"I have two python flask applications: logbook_improved, device_tracker. Both are using different login procedures and user_credentials. The user_credentials of device_tracker are also prepared to use in the logbook application. What I have todo to use the user credendials of the device_tracker also in logbook_improved. Please make coding suggestions, do not edit the code!"
+
+
 #### Coding agents and their operating environment
 
 Popular coding agents as an software layer like Claude Code, OpenHands, Cursor, GitHub Copilot coding agent, OpenCode and Devin, connects LLM's to your software code.
@@ -162,29 +165,24 @@ docker run -e SAIA_API_KEY="$SAIA_API_KEY" -v <~/docker_opencode>:/workspace -w 
 # should return something like this ...
 (py3.11_docker) user@142c945869d7:/workspace$
 
-# test1
-opencode run hello --print-logs
-opencode debug config
-
-# test2 Verification: You can test if it's working by running:
-opencode auth list
-
-# test3 config
-OPENCODE_CONFIG=$PWD/.opencode/opencode.jsonc opencode debug config
+# test list model:
+OPENCODE_CONFIG=/home/user/opencode/opencode.jsonc opencode models
 ```
 
-**Usage 2.** Run Docker iamge as container and connect to your host software repository ```</xyz/yourproject>``` and use OpenCode via terminal
+**Usage 2.** Run Docker image as container and connect to your host software repository ```</xyz/yourproject>``` and use OpenCode via terminal
 
 ```shell
 # run container
 docker run -e SAIA_API_KEY="$SAIA_API_KEY" -v </xyz/yourproject>:/workspace -w /workspace -it --rm image_sbx_opencode_anaconda:latest bash
 
+# test list model:
+OPENCODE_CONFIG=/home/user/opencode/opencode.jsonc opencode models
 
 # first request - maybe the current default LLM model is not available
-OPENCODE_CONFIG=$PWD/.opencode/opencode.jsonc opencode run "Tell me the current temperature!"
+OPENCODE_CONFIG=/home/user/opencode/opencode.jsonc opencode run "Tell me the current temperature!"
 
 # focussed model, make sure that model is at your opencode config list: --model <providername>/<model_key>
-OPENCODE_CONFIG=$PWD/.opencode/opencode.jsonc opencode run --model saia/deepseek-v4-flash-0731 "Please suggest code improvements, with focus on files below the directory: 'src/*.py'"
+OPENCODE_CONFIG=/home/user/opencode/opencode.jsonc opencode run --model saia/deepseek-v4-flash-0731 "Please suggest code improvements, with focus on files below the directory: 'src/*.py'"
 ```
 
 
