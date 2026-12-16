@@ -57,7 +57,12 @@ The sandbox is already equipped with a customizable python anaconda environment.
     a) You can mount any directory at your host that contains the software repository you want to work on (e.g:  ```</xyz/yourproject>```).
     b) In the simplest case, this can be the Opencode Sandbox repo you just cloned (e.g: ```<~/docker_opencode>```).
 
+
+<div align="centerv" style="margin-bottom: 1ex;padding-bottom: 1ex";padding-left:200px>
+    <img src="config/worksteps2.png" alt="Logo" height="300"><br/>
+</div
 -----------
+
 
 #### Preparation
 **Prep 1.** Clone this repository somewhere to you host computer: e.g: ```<~/docker_opencode>```
