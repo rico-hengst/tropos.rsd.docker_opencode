@@ -16,7 +16,11 @@ This repository and tutorial are intended for scientists and engineers who want 
 
 
 ## 1 Requirements
-* SAIA (Scalable Artificial Intelligence (AI) Accelerator) key, see [GWDG ai-services](https://docs.hpc.gwdg.de/services/ai-services/saia/index.html) (request via [API request](https://docs.hpc.gwdg.de/services/ai-services/saia/index.html#api-request))
+
+* SAIA (Scalable Artificial Intelligence (AI) Accelerator) key, see [GWDG ai-services](https://docs.hpc.gwdg.de/services/ai-services/saia/index.html). The key is required to access LLM's (Large Language Model) managed by G
+WDG. Request the SAIA_API_KEY via
++[kisski.gwdg.de](https://kisski.gwdg.de/en/services/infrastructure/software/apikeys/).
+
 * Access rights to build and run Docker images at your host computer
 
 ## 2 Intro: Agent coding
