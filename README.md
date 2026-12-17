@@ -63,7 +63,7 @@ The sandbox is already equipped with a customizable python anaconda environment.
 
 
 
-<div style="display:flex; min-heigt:100vh;">
+<div style="display:flex; min-heigt:100dvh;">
     <div style="width:60%; background-color:white; padding:3px;">
         <img src="config/worksteps2.png"
             alt="Sample image"
