@@ -1,0 +1,75 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1"
+    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 674.8260181403268 386" width="674.8260181403268" height="386">
+    <!-- svg-source:excalidraw -->
+    <metadata></metadata>
+    <defs>
+    </defs>
+    <rect x="0" y="0" width="674.8260181403268" height="386" fill="#ffffff"></rect>
+    <g stroke-linecap="round">
+        <g transform="translate(61.894024946774834 319.5) rotate(0 1.915513799004259 -142.85920712392783)">
+            <path d="M0.87 0.18 C1.48 -47.14, 3.79 -236.5, 3.96 -284.2 M-0.13 -0.77 C0.38 -48.4, 2.79 -238.49, 3.52 -285.9" stroke="#1e1e1e" stroke-width="2" fill="none"></path>
+        </g>
+        <g transform="translate(61.894024946774834 319.5) rotate(0 1.915513799004259 -142.85920712392783)">
+            <path d="M11.75 -262.29 C9.43 -268.3, 7.79 -279.39, 3.52 -285.9 M11.75 -262.29 C10.86 -267.55, 8.93 -273.19, 3.52 -285.9" stroke="#1e1e1e" stroke-width="2" fill="none"></path>
+        </g>
+        <g transform="translate(61.894024946774834 319.5) rotate(0 1.915513799004259 -142.85920712392783)">
+            <path d="M-5.35 -262.53 C-2.11 -268.58, 1.8 -279.59, 3.52 -285.9 M-5.35 -262.53 C-2.56 -267.73, -0.82 -273.31, 3.52 -285.9" stroke="#1e1e1e" stroke-width="2" fill="none"></path>
+        </g>
+    </g>
+    <mask></mask>
+    <g stroke-linecap="round">
+        <g transform="translate(63.894024946774834 320.5) rotate(0 300.6275679348037 1.3717809076979393)">
+            <path d="M1.17 0.36 C101.51 1.01, 500.96 2.6, 600.93 3.24 M0.32 -0.5 C100.69 -0.18, 500.41 0.75, 600.47 1.25" stroke="#1e1e1e" stroke-width="2" fill="none"></path>
+        </g>
+        <g transform="translate(63.894024946774834 320.5) rotate(0 300.6275679348037 1.3717809076979393)">
+            <path d="M576.95 9.72 C582.46 9.29, 587.13 7.62, 600.47 1.25 M576.95 9.72 C585.68 6.83, 596.14 3.05, 600.47 1.25" stroke="#1e1e1e" stroke-width="2" fill="none"></path>
+        </g>
+        <g transform="translate(63.894024946774834 320.5) rotate(0 300.6275679348037 1.3717809076979393)">
+            <path d="M577.01 -7.38 C582.41 -4.27, 587.07 -2.41, 600.47 1.25 M577.01 -7.38 C585.86 -3.44, 596.29 -0.38, 600.47 1.25" stroke="#1e1e1e" stroke-width="2" fill="none"></path>
+        </g>
+    </g>
+    <mask></mask>
+    <g stroke-linecap="round" transform="translate(162.89402494677483 225.5) rotate(0 6 47)">
+        <path d="M-0.05 0.81 L12.45 0.89 L12.43 93.59 L-0.42 94.38" stroke="none" stroke-width="0" fill="#ffc9c9"></path>
+        <path d="M0 0 C3.08 -0.06, 5.66 -0.26, 12 0 M0 0 C2.71 0.08, 5.24 -0.33, 12 0 M12 0 C11.5 31.26, 11.79 64.14, 12 94 M12 0 C12.27 21.59, 12.15 43.12, 12 94 M12 94 C7.62 94.11, 4.72 94.25, 0 94 M12 94 C7.93 94.07, 3.34 94.2, 0 94 M0 94 C-0.61 65.47, 0.27 39.22, 0 0 M0 94 C-0.23 69.21, -0.21 43.95, 0 0" stroke="#1e1e1e" stroke-width="2" fill="none"></path>
+    </g>
+    <g stroke-linecap="round" transform="translate(275.89402494677483 227.5) rotate(0 5.5 46.5)">
+        <path d="M0.51 0.48 L11.92 -0.3 L11.41 93.33 L0.25 93.62" stroke="none" stroke-width="0" fill="#ffc9c9"></path>
+        <path d="M0 0 C3.73 0.27, 6.95 0.13, 11 0 M0 0 C2.25 0.24, 4.81 -0.08, 11 0 M11 0 C11.99 36.25, 11.57 73.88, 11 93 M11 0 C10.77 23.11, 11.39 46.54, 11 93 M11 93 C6.98 93.11, 4.54 92.47, 0 93 M11 93 C7.46 93.29, 3.49 93.16, 0 93 M0 93 C-0.91 59.85, 0.16 25.29, 0 0 M0 93 C0.41 57.63, 0.62 21.25, 0 0" stroke="#1e1e1e" stroke-width="2" fill="none"></path>
+    </g>
+    <g stroke-linecap="round" transform="translate(393.89402494677483 65.5) rotate(0 6 128)">
+        <path d="M-0.43 -0.43 L12.83 -0.1 L11.03 256.34 L0.54 256.65" stroke="none" stroke-width="0" fill="#ffc9c9"></path>
+        <path d="M0 0 C3.05 -0.4, 6.08 -0.41, 12 0 M0 0 C2.62 -0.24, 5.16 0.25, 12 0 M12 0 C11.34 63.56, 11.25 127.21, 12 256 M12 0 C10.78 87.38, 10.85 174.56, 12 256 M12 256 C8.01 256.37, 4.06 256.57, 0 256 M12 256 C8.68 256.12, 4.77 255.75, 0 256 M0 256 C0.52 162.19, 0.58 69.89, 0 0 M0 256 C1.13 189.49, 1.08 123.08, 0 0" stroke="#1e1e1e" stroke-width="2" fill="none"></path>
+    </g>
+    <g stroke-linecap="round" transform="translate(546.8940249467748 283.5) rotate(0 6 18.5)">
+        <path d="M-0.4 0.61 L11.36 0.03 L12.11 37.36 L-1 37.45" stroke="none" stroke-width="0" fill="PaleGreen"></path>
+        <path d="M0 0 C4.23 0.46, 8.44 -0.34, 12 0 M0 0 C4.23 -0.09, 8.08 -0.07, 12 0 M12 0 C12.6 11.22, 11.93 22.95, 12 37 M12 0 C11.97 14.2, 11.94 28.97, 12 37 M12 37 C8.94 36.89, 6.88 37.41, 0 37 M12 37 C7.7 37.18, 3.57 36.79, 0 37 M0 37 C0.41 26.44, -0.03 14.42, 0 0 M0 37 C0.33 23.89, 0.23 10.7, 0 0" stroke="#1e1e1e" stroke-width="2" fill="none"></path>
+    </g>
+    <g stroke-linecap="round">
+        <g transform="translate(469.89402494677483 29.5) rotate(0 -0.8210475747024475 146.5)">
+            <path d="M0 0 C-0.9 104.85, -2.56 210.67, -1 293" stroke="#1e1e1e" stroke-width="2.5" fill="none" stroke-dasharray="8 10"></path>
+        </g>
+    </g>
+    <mask></mask>
+    <g transform="translate(-61.105975053225166 170) rotate(271.4407974392249 85.75833129882812 12.5)">
+        <text x="0" y="17.619999999999997" font-family="Patrick Hand Regular, Patrick Hand" font-size="20px" fill="#1e1e1e" text-anchor="start" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Time consumption</text>
+    </g>
+    <g transform="translate(286.89402494677483 351) rotate(0 50.141666412353516 12.5)">
+        <text x="0" y="17.619999999999997" font-family="Patrick Hand Regular, Patrick Hand" font-size="20px" fill="#1e1e1e" text-anchor="start" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Worksteps</text>
+    </g>
+    <g transform="translate(103.89402494677483 163) rotate(0 133.53334045410156 25)">
+                <text x="133.53334045410156" y="17.619999999999997" font-family="Patrick Hand Regular, Patrick Hand" font-size="20px" fill="#1e1e1e" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Aquisition SAIA API key +</text>
+        <text x="133.53334045410156" y="42.62" font-family="Patrick Hand Regular, Patrick Hand" font-size="20px" fill="#1e1e1e" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Update LLM GWDG</text>
+
+    </g>
+    <g transform="translate(332.40235624560296 10) rotate(0 65.49166870117188 25)">
+        <text x="65.49166870117188" y="17.619999999999997" font-family="Patrick Hand Regular, Patrick Hand" font-size="20px" fill="#1e1e1e" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Build Docker </text>
+        <text x="65.49166870117188" y="42.62" font-family="Patrick Hand Regular, Patrick Hand" font-size="20px" fill="#1e1e1e" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Image</text>
+    </g>
+    <g transform="translate(501.13568983324944 229.5) rotate(0 55.75833511352539 25)">
+        <text x="55.75833511352539" y="17.619999999999997" font-family="Patrick Hand Regular, Patrick Hand" font-size="20px" fill="#1e1e1e" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Run Docker</text>
+        <text x="55.75833511352539" y="42.62" font-family="Patrick Hand Regular, Patrick Hand" font-size="20px" fill="#1e1e1e" text-anchor="middle" style="white-space: pre;" direction="ltr" dominant-baseline="alphabetic">Image</text>
+    </g>
+</svg>
