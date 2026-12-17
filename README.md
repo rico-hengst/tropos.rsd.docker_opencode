@@ -75,9 +75,6 @@ The sandbox is already equipped with a customizable python anaconda environment.
         </div>
     </div>
 </div>
------------
-
-
 #### Preparation
 **Prep 1.** Clone this repository somewhere to you host computer: e.g: ```<~/docker_opencode>```
 
