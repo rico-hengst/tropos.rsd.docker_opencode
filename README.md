@@ -16,7 +16,11 @@ This repository and tutorial are intended for scientists and engineers who want 
 
 
 ## 1 Requirements
-* SAIA (Scalable Artificial Intelligence (AI) Accelerator) key, see [GWDG ai-services](https://docs.hpc.gwdg.de/services/ai-services/saia/index.html) (request via [API request](https://docs.hpc.gwdg.de/services/ai-services/saia/index.html#api-request))
+
+* SAIA (Scalable Artificial Intelligence (AI) Accelerator) key, see [GWDG ai-services](https://docs.hpc.gwdg.de/services/ai-services/saia/index.html). The key is required to access LLM's (Large Language Model) managed by G
+WDG. Request the SAIA_API_KEY via
++[kisski.gwdg.de](https://kisski.gwdg.de/en/services/infrastructure/software/apikeys/).
+
 * Access rights to build and run Docker images at your host computer
 
 ## 2 Intro: Agent coding
@@ -58,9 +62,19 @@ The sandbox is already equipped with a customizable python anaconda environment.
     b) In the simplest case, this can be the Opencode Sandbox repo you just cloned (e.g: ```<~/docker_opencode>```).
 
 
-<div align="centerv" style="margin-bottom: 1ex;padding-bottom: 1ex";padding-left:200px>
-    <img src="config/worksteps2.png" alt="Logo" height="300"><br/>
-</div
+
+<div style="display:flex; min-heigt:100vh;">
+    <div style="width:60%; background-color:white; padding:3px;">
+        <img src="config/worksteps2.png"
+            alt="Sample image"
+            style="width:100%; height:auto; display:block; border:1px solid #ccc;">
+    </div>
+    <div style="width:40%; background-color:white; padding:20px; display:flex; align-items:center; justify-content:center;">
+        <div style="background-color:#fff; padding:5px; border:0.5px solid #ddd; border-radius:3px; text-align:centemr;">
+            <p style="margin:0;"><b>Figure 1: Time consumption per workstep.</b> <br>Conclusion: <span style="border: 1px solid #ffc9c9;">Initial on-time preparation (red bars)</span> worksteps are a bit time consuming. Run the docker image as <span style="border: 1px solid PaleGreen;">"usage" (green bar) quickly executable</span>.</p>
+        </div>
+    </div>
+</div>
 -----------
 
 
